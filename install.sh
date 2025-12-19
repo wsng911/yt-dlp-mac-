@@ -1,4 +1,3 @@
-cat > install.sh <<'EOF'
 #!/usr/bin/env bash
 set -e
 
@@ -223,7 +222,6 @@ echo "📌 使用前请确保："
 echo "  - Chrome 已登录 YouTube"
 echo "  - Chrome 非无痕模式"
 echo "======================================="
-EOF
 
 chmod +x install.sh
 ./install.sh
